@@ -1,0 +1,67 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#F3F4F6"
+    android:gravity="center_horizontal">
+
+    <!-- Заголовок -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎯 Угадай число"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#111827"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Карточка -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="#FFFFFF"
+        android:elevation="6dp"
+        android:layout_marginBottom="20dp">
+
+        <TextView
+            android:id="@+id/textRange"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Угадайте случайное число"
+            android:textSize="16sp"
+            android:textColor="#374151"
+            android:layout_marginBottom="15dp" />
+
+        <EditText
+            android:id="@+id/editUserGuess"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Ваш вариант"
+            android:inputType="number"
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="15dp" />
+
+        <Button
+            android:id="@+id/btnCheckGuess"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Проверить"
+            android:backgroundTint="#2563EB"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Результат -->
+    <TextView
+        android:id="@+id/textResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#111827"
+        android:layout_marginTop="10dp" />
+</LinearLayout>
